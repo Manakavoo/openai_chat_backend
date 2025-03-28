@@ -1,7 +1,6 @@
 # Virtual Environment
 venv/
 env/
-.env
 *.env
 
 # Python Bytecode
@@ -10,10 +9,9 @@ __pycache__/
 *$py.class
 myenv/
 # Conversation Files (optional, depends on your privacy requirements)
-# conversations/*.json
-
+conversations/*.json
+templates/
 # IDE Specific
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -24,3 +22,5 @@ myenv/
 # OS Generated Files
 .DS_Store
 Thumbs.db
+config.bat
+node_modules
